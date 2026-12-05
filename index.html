@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070d1d" />
+    <meta
+      name="description"
+      content="Elder Almeida — Desenvolvedor Full Stack. Projetos, tecnologias e atividade no GitHub."
+    />
+    <title>Elder Almeida | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg
+      class="icon-sprite"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.3 9.38 7.87 10.9.58.1.79-.25.79-.56v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.47.11-3.06 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.5 3.2-1.18 3.2-1.18.63 1.59.23 2.76.11 3.06.75.81 1.2 1.84 1.2 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.77 1.06.77 2.14v3.18c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+        />
+      </symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none" />
+      </symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+        <path
+          d="M20.4 11.7a8.4 8.4 0 0 1-12.5 7.3L3 20l1-4.7a8.4 8.4 0 1 1 16.4-3.6Z"
+        />
+        <path
+          d="M8 7.5a1 1 0 0 1 1-.7h.6l1.1 2.7-1 1a9 9 0 0 0 3.8 3.8l1-1 2.7 1.1v.6a1 1 0 0 1-.7 1c-1.2.4-3.7-.4-5.7-2.4S7.6 8.7 8 7.5Z"
+        />
+      </symbol>
+      <symbol id="icon-email" viewBox="0 0 24 24">
+        <rect x="2.5" y="4.5" width="19" height="15" rx="2" />
+        <path d="m3.5 6 8.5 6.5L20.5 6" />
+      </symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24">
+        <path d="M14 4h6v6M20 4 10 14" />
+        <path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6" />
+      </symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5" />
+        <path d="M5 16v4h14v-4" />
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm1.78 13.02H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0h.01Z"
+        />
+      </symbol>
+    </svg>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="#home"
+        ><span class="brand-mark">EA</span
+        ><span>ELDER<span class="muted">ALMEIDA</span></span></a
+      >
+      <nav class="nav">
+        <a href="#about" data-i18n="nav_about">Sobre</a>
+        <a href="#experience" data-i18n="nav_experience">Experiência</a>
+        <a href="#projects" data-i18n="nav_projects">Projetos</a>
+        <a href="#stack" data-i18n="nav_stack">Tecnologias</a>
+        <a href="#education" data-i18n="nav_education">Formação</a>
+        <a href="#activity" data-i18n="nav_activity">Atividade</a>
+      </nav>
+      <div class="language-switch" aria-label="Selecionar idioma">
+        <button
+          class="lang-btn active"
+          data-lang="pt"
+          aria-label="Português do Brasil"
+          title="Português do Brasil"
+        >
+          🇧🇷 <span>PT</span>
+        </button>
+        <button
+          class="lang-btn"
+          data-lang="en"
+          aria-label="English"
+          title="English"
+        >
+          🇺🇸 <span>EN</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot"></span
+            ><span data-i18n="availability"
+              >Transformando desafios em soluções tecnológicas.</span
+            >
+          </div>
+          <p class="hello" data-i18n="hello">Olá, eu sou</p>
+          <h1>Elder <span>Almeida</span></h1>
+          <h2 class="rotating-role" aria-live="polite">
+            <span id="role-text">Engenheiro de Software</span
+            ><i class="typing-cursor" aria-hidden="true"></i>
+          </h2>
+          <p class="intro" data-i18n="intro">
+            Atuo na criação de sistemas, automações e ferramentas que
+            simplificam processos, otimizam operações e tornam tarefas complexas
+            mais eficientes.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="button primary github-button"
+              href="https://github.com/ElderAlmeiida"
+              target="_blank"
+              rel="noreferrer"
+              ><span class="github-button-content"
+                ><span class="github-button-label" data-i18n="view_github"
+                  >Ver GitHub</span
+                ><svg class="github-button-mark" aria-hidden="true">
+                  <use href="#icon-github"></use></svg></span
+              ><svg class="button-icon" aria-hidden="true">
+                <use href="#icon-external"></use></svg
+            ></a>
+            <a class="button secondary" href="#projects"
+              ><span data-i18n="explore">Explorar projetos</span
+              ><svg
+                class="button-icon button-icon-down"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M12 5v14m-7-7 7 7 7-7" /></svg
+            ></a>
+          </div>
+          <div class="tech-map" aria-label="Tecnologias principais">
+            <div class="tech-category">
+              <span class="tech-category-label" data-i18n="tech_languages"
+                >Linguagens</span
+              >
+              <div class="tech-logo-row">
+                <div class="tech-slide" id="language-slide" aria-live="polite">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg"
+                    alt="Ruby"
+                    title="Ruby"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="tech-category">
+              <span class="tech-category-label" data-i18n="tech_frameworks"
+                >Frameworks</span
+              >
+              <div class="tech-logo-row tech-relations">
+                <div
+                  class="tech-slide"
+                  id="framework-slide"
+                  aria-live="polite"
+                  title="Ruby on Rails"
+                >
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rails/rails-plain.svg"
+                    alt="Ruby on Rails"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="tech-category">
+              <span class="tech-category-label" data-i18n="tech_database"
+                >Banco de dados</span
+              >
+              <div class="tech-logo-row">
+                <div class="tech-slide" id="database-slide" aria-live="polite">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+                    alt="PostgreSQL"
+                    title="PostgreSQL"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="tech-category">
+              <span class="tech-category-label" data-i18n="tech_infra"
+                >Infraestrutura</span
+              >
+              <div class="tech-logo-row">
+                <div class="tech-slide" id="infra-slide" aria-live="polite">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+                    alt="Docker"
+                    title="Docker"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="profile-card">
+            <img src="profile.jpeg" alt="Foto de Elder Almeida" />
+            <div class="profile-card-info">
+              <span class="profile-status"
+                ><i></i><span data-i18n="profile_status">Disponível</span></span
+              >
+              <strong>Elder Almeida</strong>
+            </div>
+          </div>
+          <div class="code-card">
+            <div class="window-bar">
+              <i></i><i></i><i></i><span>developer.rb</span>
+            </div>
+            <pre><code><span class="syntax-purple">class</span> <span class="syntax-green" data-i18n="code_class">Desenvolvedor</span>
+  <span class="syntax-purple">def</span> initialize
+    @name = <span class="syntax-yellow">"Elder Almeida"</span>
+    @focus = [
+      <span class="syntax-yellow" data-i18n="code_focus_1">"Resolução de problemas"</span>,
+      <span class="syntax-yellow" data-i18n="code_focus_2">"Sistemas escaláveis"</span>,
+      <span class="syntax-yellow" data-i18n="code_focus_3">"Automação de processos"</span>,
+      <span class="syntax-yellow" data-i18n="code_focus_4">"Integração de sistemas"</span>,
+      <span class="syntax-yellow" data-i18n="code_focus_5">"Otimização de processos"</span>,
+      <span class="syntax-yellow" data-i18n="code_focus_6">"Desenvolvimento de soluções"</span>
+    ]
+  <span class="syntax-purple">end</span>
+
+  <span class="syntax-purple">def</span> build
+    <span data-i18n="code_learn">aprender</span>
+    <span data-i18n="code_create">criar</span>
+    <span data-i18n="code_improve">melhorar</span>
+  <span class="syntax-purple">end</span>
+<span class="syntax-purple">end</span></code></pre>
+            <div class="code-footer">
+              <span class="pulse"></span
+              ><span data-i18n="code_status">Sempre construindo algo novo</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <span class="section-index">01 /</span>
+          <h2 data-i18n="about_title">Sobre mim</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead" data-i18n="about_lead">
+            Sou desenvolvedor de software interessado em transformar ideias e
+            necessidades em aplicações funcionais.
+          </p>
+          <div class="about-details">
+            <p data-i18n="about_text">
+              Gosto de participar de todo o ciclo de desenvolvimento, da
+              compreensão do problema à implementação e evolução do software.
+              Minha experiência envolve sistemas web, APIs, integrações,
+              automação e infraestrutura. Tenho como destaque o
+              <strong>SUEI</strong>, uma plataforma de gestão educacional que
+              desenvolvo para integrar processos acadêmicos e administrativos em
+              um único ambiente. Tenho especial interesse em desenvolvimento
+              backend, arquitetura de sistemas e aplicações escaláveis, sempre
+              buscando criar soluções práticas que resolvam problemas reais.
+            </p>
+            <div class="interest-list">
+              <span data-i18n="interest_1">Resolução de problemas</span>
+              <span data-i18n="interest_2">Trabalho em equipe</span>
+              <span data-i18n="interest_3">Autonomia e iniciativa</span>
+              <span data-i18n="interest_4">Proatividade</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading">
+          <span class="section-index">02 /</span>
+          <h2 data-i18n="experience_title">Experiência profissional</h2>
+        </div>
+        <div class="experience-grid">
+          <article class="experience-card experience-primary">
+            <div class="experience-top">
+              <span class="experience-type" data-i18n="experience_independent"
+                >FREELANCER</span
+              >
+              <span class="experience-period" data-i18n="experience_period_1"
+                >Abr. 2026 – Atual</span
+              >
+            </div>
+            <h3 data-i18n="experience_role_1">Desenvolvedor Full Stack</h3>
+            <p data-i18n="experience_desc_1">
+              Desenvolvimento de sistemas web e soluções próprias, atuando da
+              concepção à implantação.
+            </p>
+            <ul>
+              <li data-i18n="experience_b1_1">
+                Backend com Ruby on Rails e Java
+              </li>
+              <li data-i18n="experience_b1_2">
+                Frontend com React e TypeScript
+              </li>
+              <li data-i18n="experience_b1_3">
+                Bancos de dados PostgreSQL e MySQL
+              </li>
+              <li data-i18n="experience_b1_4">
+                APIs, integrações e regras de negócio
+              </li>
+              <li data-i18n="experience_b1_5">
+                Infraestrutura com Docker e Linux
+              </li>
+            </ul>
+          </article>
+
+          <article class="experience-card experience-life">
+            <div class="experience-top">
+              <div class="company-logo" aria-label="Techmobil">
+                <span>Techmobil</span>
+              </div>
+              <span
+                class="experience-period techmobil-period"
+                data-i18n="experience_period_3"
+                >Jun. 2025 – Jul. 2026</span
+              >
+            </div>
+            <div class="techmobil-timeline">
+              <button
+                type="button"
+                class="timeline-item"
+                data-role="0"
+                data-i18n="experience_period_2"
+              >
+                Abr. 2025 – Jun. 2025
+              </button>
+              <i></i>
+              <button
+                type="button"
+                class="timeline-item active"
+                data-role="1"
+                data-i18n="experience_period_3"
+              >
+                Jun. 2025 – Jul. 2026
+              </button>
+            </div>
+            <div class="experience-role-slider" id="vida-role-slider">
+              <div class="experience-role-slide" data-role="0">
+                <h3 data-i18n="experience_role_2">
+                  Estagiário de Desenvolvimento de Software
+                </h3>
+                <p data-i18n="experience_desc_2">
+                  Apoio ao desenvolvimento e manutenção de aplicações.
+                </p>
+                <ul>
+                  <li data-i18n="experience_b2_1">
+                    Implementação de funcionalidades
+                  </li>
+                  <li data-i18n="experience_b2_2">Correção de bugs e testes</li>
+                  <li data-i18n="experience_b2_3">Versionamento de código</li>
+                  <li data-i18n="experience_b2_4">
+                    Aplicação de boas práticas
+                  </li>
+                </ul>
+              </div>
+              <div class="experience-role-slide active" data-role="1">
+                <h3 data-i18n="experience_role_3">
+                  Desenvolvedor de Software Trainee
+                </h3>
+                <p data-i18n="experience_desc_3">
+                  Desenvolvimento e manutenção de um sistema de gestão para
+                  laboratórios e clínicas.
+                </p>
+                <ul>
+                  <li data-i18n="experience_b3_1">
+                    Implementação e melhoria de funcionalidades
+                  </li>
+                  <li data-i18n="experience_b3_2">
+                    Automação de processos com Python
+                  </li>
+                  <li data-i18n="experience_b3_3">
+                    Refatoração e organização de módulos
+                  </li>
+                  <li data-i18n="experience_b3_4">
+                    Correção de bugs e análise de demandas
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <span class="section-index">03 /</span>
+          <h2 data-i18n="projects_title">Projetos em destaque</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured" tabindex="0">
+            <div class="project-top">
+              <span class="project-icon">🎓</span
+              ><span class="project-type" data-i18n="project_platform"
+                >PLATAFORMA · ERP</span
+              >
+            </div>
+            <h3>SUEI</h3>
+            <p class="project-subtitle" data-i18n="suei_subtitle">
+              Sistema Unificado de Educação Integrada
+            </p>
+            <p data-i18n="suei_desc">
+              Plataforma modular de gestão educacional desenvolvida para
+              centralizar e integrar processos acadêmicos e administrativos em
+              um único ambiente. Possibilita o gerenciamento de alunos,
+              matrículas, cursos, turmas, professores, atividades e materiais
+              didáticos, com recursos organizados por instituição.
+            </p>
+            <p class="project-usage" data-i18n="suei_usage">
+              Atualmente em operação, atende cerca de 60 alunos, além dos
+              usuários administrativos, e segue em constante evolução.
+            </p>
+            <div class="project-tech-reveal" aria-label="Tecnologias do SUEI">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg"
+                alt="Ruby"
+                title="Ruby"
+              />
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rails/rails-plain.svg"
+                alt="Ruby on Rails"
+                title="Ruby on Rails"
+              />
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+                alt="PostgreSQL"
+                title="PostgreSQL"
+              />
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+                alt="Docker"
+                title="Docker"
+              />
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg"
+                alt="Cloudflare R2"
+                title="Cloudflare R2"
+              />
+            </div>
+            <div class="project-bottom">
+              <span data-i18n="suei_status"
+                >Status: Em operação e desenvolvimento contínuo.</span
+              >
+            </div>
+          </article>
+          <article class="project-card" tabindex="0">
+            <div class="project-top">
+              <span class="project-icon">📍</span
+              ><span class="project-type" data-i18n="project_academic"
+                >PROJETO ACADÊMICO · UNEX</span
+              >
+            </div>
+            <h3>Realtime Location API</h3>
+            <p class="project-subtitle" data-i18n="location_subtitle">
+              API de localização em tempo real
+            </p>
+            <p data-i18n="location_desc">
+              API desenvolvida com NestJS e TypeScript para captura,
+              processamento e disponibilização de dados de localização
+              geográfica em tempo real, com suporte à visualização em mapas
+              interativos por meio da biblioteca Leaflet.
+            </p>
+            <p data-i18n="location_context">
+              Desenvolvida como parte de um projeto acadêmico na UNEX, foi
+              concebida para integrar uma solução de botão de pânico voltada à
+              segurança feminina, permitindo o compartilhamento da localização
+              do usuário em situações de emergência.
+            </p>
+            <div
+              class="project-tech-reveal"
+              aria-label="Tecnologias da Realtime Location API"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg"
+                alt="NestJS"
+                title="NestJS"
+              />
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+                alt="TypeScript"
+                title="TypeScript"
+              />
+              <img
+                src="https://cdn.simpleicons.org/leaflet/199900"
+                alt="Leaflet"
+                title="Leaflet"
+              />
+            </div>
+            <div class="project-bottom">
+              <span data-i18n="project_academic_label"
+                >Status: Projeto acadêmico.</span
+              ><a
+                href="https://github.com/ElderAlmeiida/realtime-location-api"
+                target="_blank"
+                rel="noreferrer"
+                ><span data-i18n="view_repository">Ver repositório</span
+                ><svg class="button-icon" aria-hidden="true">
+                  <use href="#icon-external"></use></svg
+              ></a>
+            </div>
+          </article>
+        </div>
+        <div class="projects-action">
+          <a
+            class="button secondary"
+            href="https://github.com/ElderAlmeiida?tab=repositories"
+            target="_blank"
+            rel="noreferrer"
+            ><span data-i18n="view_all_projects">Ver todos os projetos</span
+            ><svg class="button-icon" aria-hidden="true">
+              <use href="#icon-external"></use></svg
+          ></a>
+        </div>
+      </section>
+
+      <section class="section" id="stack">
+        <div class="section-heading">
+          <span class="section-index">04 /</span>
+          <h2 data-i18n="stack_title">Tecnologias & ferramentas</h2>
+        </div>
+        <div class="stack-grid tech-stack-grid">
+          <div class="stack-card tech-stack-card">
+            <h3 id="languages-title" data-i18n="tech_languages">Linguagens</h3>
+            <div
+              class="tech-carousel"
+              data-tech-carousel="languages"
+              role="region"
+              aria-labelledby="languages-title"
+              tabindex="0"
+            >
+              <div class="tech-carousel-track"></div>
+            </div>
+          </div>
+          <div class="stack-card tech-stack-card">
+            <h3 id="frameworks-title" data-i18n="tech_frameworks">
+              Frameworks
+            </h3>
+            <div
+              class="tech-carousel"
+              data-tech-carousel="frameworks"
+              role="region"
+              aria-labelledby="frameworks-title"
+              tabindex="0"
+            >
+              <div class="tech-carousel-track"></div>
+            </div>
+          </div>
+          <div class="stack-card tech-stack-card">
+            <h3 id="database-infra-title" data-i18n="database_infra">
+              Banco de dados & infraestrutura
+            </h3>
+            <div
+              class="tech-carousel"
+              data-tech-carousel="database"
+              role="region"
+              aria-labelledby="database-infra-title"
+              tabindex="0"
+            >
+              <div class="tech-carousel-track"></div>
+            </div>
+          </div>
+          <div class="stack-card tech-stack-card">
+            <h3 id="tools-title" data-i18n="tools">Ferramentas</h3>
+            <div
+              class="tech-carousel"
+              data-tech-carousel="tools"
+              role="region"
+              aria-labelledby="tools-title"
+              tabindex="0"
+            >
+              <div class="tech-carousel-track"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="section-heading">
+          <span class="section-index">05 /</span>
+          <h2 data-i18n="education_title">Formação</h2>
+        </div>
+        <div class="education-grid">
+          <article class="education-card">
+            <div class="education-logo">
+              <img
+                src="https://unex.edu.br/wp-content/themes/uniftc-iwwa/img/icons/icon-logo.svg"
+                alt="Logo da UNEX"
+                loading="lazy"
+              />
+            </div>
+            <div class="education-details">
+              <span class="education-eyebrow" data-i18n="education_degree"
+                >Graduação</span
+              >
+              <h3 data-i18n="degree_title">
+                Bacharelado em Sistemas de Informação
+              </h3>
+              <span class="education-institution" data-i18n="degree_school"
+                >UNEX</span
+              >
+              <span class="education-period">2021–2025</span>
+            </div>
+          </article>
+          <article class="languages-card">
+            <h3 data-i18n="languages_title">Idiomas</h3>
+            <ul class="language-list">
+              <li>
+                <span data-i18n="language_portuguese">Português</span
+                ><strong data-i18n="level_native">Nativo</strong>
+              </li>
+              <li>
+                <span data-i18n="language_english">Inglês</span
+                ><strong data-i18n="level_advanced">Avançado</strong>
+              </li>
+              <li>
+                <span data-i18n="language_spanish">Espanhol</span
+                ><strong data-i18n="level_basic">Básico</strong>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="activity">
+        <div class="section-heading">
+          <span class="section-index">06 /</span>
+          <h2 data-i18n="activity_title">Atividade no GitHub</h2>
+        </div>
+        <p class="section-description" data-i18n="activity_desc">
+          Acompanhe meus commits, linguagens mais utilizadas e histórico de
+          contribuições.
+        </p>
+        <div class="stats-grid">
+          <div class="stat-panel">
+            <h3 data-i18n="github_stats">Estatísticas</h3>
+            <img
+              loading="lazy"
+              src="https://github-stats-extended.vercel.app/api?username=ElderAlmeiida&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&rank_icon=github&title_color=67a3ff&text_color=e2eaff&icon_color=76d3d0&border_color=67a3ff&bg_color=070d1d"
+              alt="GitHub stats"
+            />
+          </div>
+          <div class="stat-panel">
+            <h3 data-i18n="top_languages">Linguagens mais utilizadas</h3>
+            <img
+              loading="lazy"
+              src="https://github-stats-extended.vercel.app/api/top-langs/?username=ElderAlmeiida&layout=compact&theme=transparent&hide_border=true&langs_count=8&title_color=67a3ff&text_color=e2eaff&border_color=67a3ff&bg_color=070d1d"
+              alt="Top languages"
+            />
+          </div>
+        </div>
+        <div class="stat-panel wide-stat">
+          <h3 data-i18n="contribution_streak">Sequência de contribuições</h3>
+          <img
+            loading="lazy"
+            src="https://streak-stats.demolab.com?user=ElderAlmeiida&theme=transparent&hide_border=true&ring=67a3ff&fire=76d3d0&currStreakNum=67a3ff&sideNums=e2eaff&currStreakLabel=a78bfa&sideLabels=9aaac8&dates=9aaac8&stroke=67a3ff&background=070d1d&border=67a3ff"
+            alt="GitHub contribution streak"
+          />
+        </div>
+        <div class="stat-panel wide-stat">
+          <h3 data-i18n="activity_graph">Gráfico de atividade</h3>
+          <img
+            loading="lazy"
+            src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ElderAlmeiida&bg_color=070d1d&color=67a3ff&line=67a3ff&point=76d3d0&area=true&hide_border=true"
+            alt="GitHub activity graph"
+          />
+        </div>
+        <div class="snake-panel">
+          <div>
+            <span class="section-index">CONTRIBUTIONS</span>
+            <h3 data-i18n="snake_title">Cada contribuição conta.</h3>
+          </div>
+          <img
+            loading="lazy"
+            src="https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg"
+            alt="GitHub contribution snake"
+          />
+        </div>
+      </section>
+
+      <section class="contact">
+        <span class="section-index">07 / CONTACT</span>
+        <h2 data-i18n="contact_title">Vamos construir algo juntos?</h2>
+        <p data-i18n="contact_desc">
+          Estou aberto a trocar experiências, colaborar em projetos e conversar
+          sobre tecnologia.
+        </p>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:eldermvp97@gmail.com"
+            ><svg class="button-icon" aria-hidden="true">
+              <use href="#icon-email"></use></svg
+            ><span data-i18n="contact_email">E-mail</span></a
+          >
+          <a
+            class="button secondary"
+            href="https://wa.me/5573999245853"
+            target="_blank"
+            rel="noreferrer"
+            ><svg class="button-icon" aria-hidden="true">
+              <use href="#icon-whatsapp"></use></svg
+            ><span data-i18n="contact_whatsapp">WhatsApp</span></a
+          >
+        </div>
+        <a class="back-to-top" href="#home" data-i18n="back_top"
+          >Voltar ao topo ↑</a
+        >
+      </section>
+    </main>
+    <footer>
+      <span>© <span id="year"></span> Elder Almeida</span>
+      <span data-i18n="footer">Feito com curiosidade e código.</span>
+      <div class="footer-contact-icons">
+        <a
+          href="https://github.com/ElderAlmeiida"
+          target="_blank"
+          rel="noreferrer"
+          title="GitHub"
+          aria-label="GitHub"
+          ><svg class="footer-brand-icon" aria-hidden="true">
+            <use href="#icon-github"></use></svg
+          ><span class="sr-only">GitHub</span></a
+        >
+        <a
+          href="https://www.linkedin.com/in/elderalmeiida/"
+          target="_blank"
+          rel="noreferrer"
+          title="LinkedIn"
+          aria-label="LinkedIn"
+          ><svg class="footer-brand-icon" aria-hidden="true">
+            <use href="#icon-linkedin"></use></svg
+          ><span class="sr-only">LinkedIn</span></a
+        >
+        <a
+          href="https://instagram.com/elder.almeiida_"
+          target="_blank"
+          rel="noreferrer"
+          title="Instagram"
+          ><svg aria-hidden="true"><use href="#icon-instagram"></use></svg
+          ><span class="sr-only" data-i18n="contact_instagram"
+            >Instagram</span
+          ></a
+        >
+        <a
+          href="https://wa.me/5573999245853"
+          target="_blank"
+          rel="noreferrer"
+          title="WhatsApp"
+          ><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg
+          ><span class="sr-only" data-i18n="contact_whatsapp">WhatsApp</span></a
+        >
+        <a href="mailto:eldermvp97@gmail.com" title="E-mail"
+          ><svg aria-hidden="true"><use href="#icon-email"></use></svg
+          ><span class="sr-only" data-i18n="contact_email">E-mail</span></a
+        >
+      </div>
+    </footer>
+    <a
+      class="resume-download-float"
+      id="resume-download-float"
+      href="Elder-Almeida-Curriculo.pdf"
+      target="_blank"
+      rel="noopener"
+      aria-label="Baixar currículo em PDF"
+    >
+      <svg aria-hidden="true"><use href="#icon-download"></use></svg>
+      <span class="sr-only" data-i18n="resume_aria"
+        >Baixar currículo em PDF</span
+      >
+      <span
+        class="resume-download-prompt"
+        aria-hidden="true"
+        data-i18n="resume_download"
+        >Baixar currículo</span
+      >
+    </a>
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/5573999245853"
+      target="_blank"
+      rel="noreferrer"
+    >
+      <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+      <span class="sr-only" data-i18n="whatsapp_aria"
+        >Fale comigo pelo WhatsApp</span
+      >
+      <span
+        class="whatsapp-float-prompt"
+        aria-hidden="true"
+        data-i18n="contact_me"
+        >Contate-me</span
+      >
+    </a>
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
